@@ -111,12 +111,13 @@ The project uses a MySQL database named:
 
 Students Table
 
-Field| Data Type| Description
-id| INT| Unique student identifier
-full_name| VARCHAR(100)| Student's full name
-age| INT| Student's age
-email| VARCHAR(100)| Student's email
-course| VARCHAR(100)| Student's course
+| Field | Data Type | Description |
+|:------|:----------|:------------|
+| id | INT | Unique student identifier |
+| full_name | VARCHAR(100) | Student's full name |
+| age | INT | Student's age |
+| email | VARCHAR(100) | Student's email |
+| course | VARCHAR(100) | Student's course |
 
 The "id" field is the primary key and uses AUTO_INCREMENT to generate unique identifiers.
 
