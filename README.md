@@ -81,14 +81,15 @@ Connects the application to MySQL for storing and retrieving student information
 
 💻 Technology Stack
 
-Technology| Purpose
-Python| Main programming language
-MySQL| Database management
-Tkinter| Graphical user interface
-MySQL Connector| Python–MySQL connectivity
-SQL| Database operations
-PyInstaller| Executable application packaging
-Visual Studio Code| Development environment
+| Technology | Purpose |
+|:-----------|:--------|
+| Python | Main programming language |
+| MySQL | Database management |
+| Tkinter | Graphical user interface |
+| MySQL Connector | Python–MySQL connectivity |
+| SQL | Database operations |
+| PyInstaller | Executable application packaging |
+| Visual Studio Code | Development environment |
 
 🏗️ System Architecture
 
