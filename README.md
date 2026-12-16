@@ -30,7 +30,7 @@ The application features a purple-themed graphical interface designed for simple
 
 Screenshots of the application will be added here.
 
-<!-- Add application screenshots in this section later. -->🚀 Installation and Setup
+<!-- Add application screenshots in this section later. --> Installation and Setup
 
 Requirements
 
