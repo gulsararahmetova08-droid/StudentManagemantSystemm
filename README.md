@@ -1,6 +1,6 @@
 🎓 Student Management System
 
-A Python and MySQL-based desktop application for efficient student information management.
+A Python and MySQL-based desktop application for efficient student information management
 
 ---
 
