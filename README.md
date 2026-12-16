@@ -126,12 +126,12 @@ CRUD Operations
 
 The system implements the four fundamental database operations:
 
-Operation| Description
-CREATE| Add new student records
-READ| Retrieve student information
-UPDATE| Modify existing records
-DELETE| Remove student records
-
+| Operation | Description |
+|:----------|:------------|
+| CREATE | Add new student records |
+| READ | Retrieve student information |
+| UPDATE | Modify existing records |
+| DELETE | Remove student records |
 🔨 Development Process
 
 The project was developed through several stages.
@@ -231,12 +231,12 @@ The team worked on project planning, development, database management, documenta
 
 🧩 Challenges and Solutions
 
-Challenge| Approach
-Database connectivity| Configuring the Python–MySQL connection
-Data organization| Creating a structured MySQL table
-Application functionality| Implementing student management operations
-Application execution| Packaging the application using PyInstaller
-
+| Challenge | Approach |
+|:----------|:---------|
+| Database connectivity | Configuring the Python–MySQL connection |
+| Data organization | Creating a structured MySQL table |
+| Application functionality | Implementing student management operations |
+| Application execution | Packaging the application using PyInstaller |
 🔮 Future Improvements
 
 Possible improvements for future versions include:
@@ -262,13 +262,14 @@ The application provides a foundation for further development and additional stu
 
 📌 Project Information
 
-Category| Details
-Project Name| Student Management System
-Project Type| University Project
-Programming Language| Python
-Database| MySQL
-User Interface| Tkinter
-Team Size| 3 Students
+| Category | Details |
+|:---------|:--------|
+| Project Name | Student Management System |
+| Project Type | University Project |
+| Programming Language | Python |
+| Database | MySQL |
+| User Interface | Tkinter |
+| Team Size | 3 Students |
 
 Developed as part of a university course project.
 
