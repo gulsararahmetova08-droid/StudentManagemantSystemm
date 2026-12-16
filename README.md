@@ -218,9 +218,10 @@ This project was developed by a team of three students as part of a university p
 
 | Team Member | Role | Responsibilities |
 |---|---|---|
-| Shakhnoza | Main Developer | Application development and database integration |
-| Madina | Team Member | Project documentation and assigned tasks |
-| Jasmina | Team Member | Presentation preparation and assigned tasks |
+| Shakhnoza | Main Developer |  Main application development, Python programming, MySQL integration, implementation of core features, and testing. |
+| Madina | Team Member | Contribution to assigned project tasks and collaborative development. |
+| Jasmina | Team Member |  Contribution to assigned project tasks and collaborative development.
+ |
 
 Team Collaboration
 
