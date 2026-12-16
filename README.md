@@ -78,15 +78,18 @@ Additional files and folders may be included depending on the final project vers
 
 Team Members
 
-This project was developed by a team of four students.
+👥 Team Members
 
-Team Member| Role| Main Responsibilities
-Shakhnoza| Main Developer| Application development, Python programming, database integration, implementation and testing
-Member 2| Database Contributor| Database design and SQL-related tasks
-Member 3| Documentation Contributor| Project documentation and report preparation
-Member 4| Presentation Contributor| Presentation preparation and project demonstration
+This project was developed by a team of three students as part of a university project.
 
-Replace the placeholder names and responsibilities with the confirmed team information.
+Team Member| Role| Responsibilities(I25D)
+Shakhnoza| Main Developer| Python application development, MySQL integration, implementation of core features, and testing.
+Madina| Team Member| Contribution to project tasks, documentation, and project development.
+Jasmina| Team Member| Contribution to project tasks, presentation preparation, and project development.
+
+Team Collaboration
+
+The team worked together on project planning, development, database management, documentation, and presentation preparation.
 
 Challenges and Solutions
 
